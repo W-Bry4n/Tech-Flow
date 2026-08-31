@@ -21,4 +21,17 @@ print("Status da Sala B1",sala[1][0])
 print("Status da Sala B2",sala[1][1])
 print("Classificação de Status: 1 = Ocupada e 0 = Livre")
 
-#Etapa
+#Etapa3 - Leitura de Dados Operacionais
+with open("dados.csv", "r", encoding="utf-8") as arquivo:
+    cabecalho = arquivo.readline()
+    linha1 = arquivo.readline()
+    linha2 = arquivo.readline()
+    linha3 = arquivo.readline()
+    linha4 = arquivo.readline()
+
+print("Cabeçalho:", cabecalho)
+print("Linha 1:", linha1)
+print("Linha 2:", linha2)
+print("Linha 3:", linha3)
+print("Linha 4:", linha4)
+
