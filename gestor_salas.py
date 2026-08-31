@@ -20,3 +20,5 @@ print("Status da Sala A2",sala[0][1])
 print("Status da Sala B1",sala[1][0])
 print("Status da Sala B2",sala[1][1])
 print("Classificação de Status: 1 = Ocupada e 0 = Livre")
+
+#Etapa
