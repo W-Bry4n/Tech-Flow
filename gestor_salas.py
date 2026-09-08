@@ -35,3 +35,16 @@ print("Linha 2:", linha2)
 print("Linha 3:", linha3)
 print("Linha 4:", linha4)
 
+#Etapa4 Painel Consolidado da Empresa
+startups = Startup["nome"]
+custos = [
+    float(linha.split(",")[1].strip())
+    for linha in (linha1, linha2, linha3, linha4)
+]
+custo_total = sum(custos)
+
+print("\nPAINEL CONSOLIDADO DA EMPRESA")
+print("Empresa:", startups)
+print("Sala ocupada: Sala A1")
+print(f"Valor total investido/gasto: R$ {custo_total:.2f}")
+
